@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pseudo-element</title>
+    <!-- /* synatx = selector :: Pseudo-element */ -->
+    <style>
+      p::first-letter {
+        font-size: 35px;
+        color: red;
+      }
+      /* ::first-line pseudo-element can only be applied to block-level elements. */
+      p::first-line {
+        font-size: 20px;
+        color: blue;
+      }
+      h1::before {
+        content: url(q.png);
+      }
+      h1::after {
+        content: " addede after";
+      }
+      /* univarsal selector */
+      ::selection {
+        color: rgb(0, 255, 251);
+        background-color: rgb(189, 144, 173);
+      }
+    </style>
+  </head>
+  <body>
+    <h1>heading</h1>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum magnam,
+      architecto cumque odio a quis sint ducimus inventore reprehenderit eum nam
+      nihil provident dolorem atque laudantium mollitia asperiores id
+      necessitatibus. Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+      Autem fugit esse vero cumque consectetur! Fuga ut repellat corporis hic
+      labore id porro voluptate, minus similique asperiores veritatis tempora
+      quasi facilis obcaecati rerum consectetur? Perferendis corrupti quas earum
+      vero illo vitae quod fuga voluptate veniam mollitia nam, officiis facere
+      laudantium, in ut. Architecto expedita saepe porro nihil? Quas enim
+      pariatur culpa, exercitationem, perferendis eius sunt vero a tenetur optio
+      dolore autem similique fugit asperiores ex distinctio iure ab alias
+      provident earum necessitatibus consequatur? Dignissimos impedit pariatur
+      suscipit ratione nam fugit in, excepturi natus ipsa reiciendis quam
+      eveniet quos harum eius minima autem ducimus nemo nesciunt, sed quas ab
+      dicta voluptates velit! Architecto, totam nemo. Soluta modi tempora neque
+      nostrum, repudiandae accusantium sequi officiis similique ea deleniti odit
+      labore nesciunt excepturi reprehenderit quaerat veniam, commodi est
+      consectetur non minus veritatis ducimus repellat hic! In explicabo
+      similique doloribus minus distinctio nostrum qui voluptatum inventore, eum
+      consectetur dignissimos corporis fugiat sit facilis. Nam ipsa nesciunt
+      odit sint commodi eligendi rem aspernatur asperiores pariatur ab expedita
+      quisquam, accusantium repudiandae eaque nihil quasi explicabo ullam!
+      Exercitationem voluptatibus enim eligendi numquam harum laudantium
+      adipisci, ut ex, dolore itaque dolores nisi voluptas. Quia accusantium
+      totam rem iste consectetur!
+    </p>
+  </body>
+</html>

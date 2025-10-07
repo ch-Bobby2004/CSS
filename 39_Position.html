@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>position Property</title>
+</head>
+<body>
+    <!-- static(defualt), relative ,fixed ,absolute ,sticky -->
+    <!-- Elements are then positioned using the top, bottom, left, and right properties. However, these properties will not work unless the position property is set first. They also work differently depending on the position value. -->
+<style>
+.container{
+    border: 2px solid black;
+    background-color: hotpink;
+    height: 11111px;
+    margin: 122px;
+  
+    /* position: relative;  */       /* for example of absolute  */
+}
+.box{
+    border: 2px solid red;
+    width: 150px;
+    height: 150px;
+    margin: 2px;
+    display: inline-block;
+}
+#box3{
+    /* static by defult */
+
+    /* relativeto its normal position  and it will leave a gap and ocuupay our place*/
+    /* position: relative;
+    top: 50px;
+    left: 50px; */
+    
+    /* absolute move on parent diraction dont leave a gap position parent other wise body */
+    /* position: absolute;
+    top: 34px;
+    left: 24px; */
+   
+    /* position fixed   */
+    /* position: fixed; is positioned relative to the viewport,  */
+      position: fixed;
+     right: 4px;
+    bottom:4px;
+
+      position: sticky; 
+      top: 4px;
+     
+}
+    </style>
+</body>
+<div class="container">
+    <div class="box" id="box1">1</div>
+    <div class="box" id="box2">2</div>
+    <div class="box" id="box3">3</div>
+    <div class="box" id="box4">4</div>
+</html>

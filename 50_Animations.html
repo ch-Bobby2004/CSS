@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animations</title>
+    <style>
+        @keyframes changecolor{
+            from { background-color:black ; }
+            to { background-color: hotpink; }
+        }
+        @keyframes changecolor{
+            0%{
+                background-color: blanchedalmond;
+            }
+            25%{
+                background-color: aqua;
+                width: 300px;
+            }
+            75%{
+              background-color: blue;
+              width: 200px;
+            }
+            100%{
+              background-color: brown;
+            }
+        }
+        #div1{
+            background-color: lawngreen;
+            height: 200px;
+            width: 200px;
+            animation-name:changecolor ;
+            animation-duration: 3s;
+            animation-delay: 2s;
+            animation-iteration-count: 3;
+            animation-iteration-count: infinite;
+            animation-timing-function: ease-in;
+        }
+        #div2{
+            background-color: lawngreen;
+            height: 200px;
+            width: 200px;
+            animation-name:changecolor ;
+            animation-duration: 3s;
+            animation-delay: 2s;
+            animation-iteration-count: 3;
+            animation-iteration-count: infinite;
+            animation-direction: reverse;
+            /* forword and backword */
+            animation-direction: alternate;
+            /*backword  and  forword */
+            animation-direction: alternate-reverse;
+            animation-timing-function: ease-out;
+
+        }
+    </style>
+</head>
+<body>
+    <div id="div1"></div> <hr>
+    <div id="div2"></div>
+</body>
+</html>

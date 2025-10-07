@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> display Property</title>
+    <style>
+        /* Block inline inline-Block none */
+        /* Block
+        1. new line  
+        2. full width
+        3. apply height and width*/
+
+        /* inline
+        1. not start new line  
+        2.  no full width
+        3. not apply height and width 
+        4.padding overide on top and bottom*/
+        
+        /* inline-block
+        1. not start new line  
+        2.  no full width
+        3. apply height and width */
+
+        /* display :none */
+        
+
+
+    .display{
+        border: 1px solid red;
+        height: 100px;
+        width: 50%;
+        /* convert in inline */
+        display: inline;
+        display: inline-block;
+        /* display: block; */
+    }
+   #div1{
+    /* hide the element not leve a gap */
+        /* display: none; */
+        /* hide the element  leve a gap */
+        visibility: hidden;
+
+   }
+    </style>
+</head>
+<body>
+    <div class="display"  id="div1"> this is a div 1</div>
+    <div class="display"> this is a div 2</div>
+</body>
+</html>

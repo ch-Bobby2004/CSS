@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>founts</title>
+    <!-- /* google founts */ -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css?family=Sofia&effect=fire"
+    />
+
+    <style>
+      /* <!-- downloded founts --> */
+      @font-face {
+        /* name what you want */
+        font-family: "abc";
+        src: url("monsieur-la-doulaise/MonsieurLaDoulaise-Regular.ttf");
+      }
+      h1 {
+        /* font-weight 100 to 900 */
+        font-weight: 34;
+        font-size: xx-small;
+        font-size: smaller;
+        font-size: xx-large;
+        font-size: x-small;
+        font-size: larger;
+        /* multipe founts for if first fount not found than use next fount and so on */
+        /* one word fonts name than no("") multiple word than ("") */
+        /* Note: If the font name is more than one word, it must be in quotation marks, like: "Times New Roman". */
+        font-family: "Courier New", Courier, monospace;
+      }
+      p {
+        font-size: 30px;
+        font-weight: bolder;
+        font-weight: normal;
+        font-weight: bold;
+        font-style: italic;
+        font-style: normal;
+        font-style: oblique;
+        font-variant: small-caps;
+        /* line gap */
+        line-height: 54px;
+      }
+      div {
+        /* google founts */
+        font-family: "Pacifico", cursive;
+        /* weight of google founts */
+        font-weight: 900;
+      }
+      span {
+        /* downloded founts */
+        font-family: "abc";
+      }
+      /* font-style   font-variant    font-weight     font-size/line-height     font-family */
+      /* fonts shorthand */
+      /* font: italic small-caps bold 12px/30px Georgia, serif; */
+
+
+
+
+      /* Set Font Size With Em
+To allow users to resize the text (in the browser menu), many developers use em instead of pixels.
+
+1em is equal to the current font size. The default text size in browsers is 16px. So, the default size of 1em is 16px.
+
+The size can be calculated from pixels to em using this formula: pixels/16=em */
+
+
+
+/* Being able to manage the text size is important in web design. However, you should not use font size adjustments to make paragraphs look like headings, or headings look like paragraphs.
+
+Always use the proper HTML tags, like <h1> - <h6> for headings and <p> for paragraphs. */
+    </style>
+  </head>
+  <body>
+    <h1>This is heading</h1>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos doloribus
+      inventore repellendus animi ducimus ipsa ut, aut veniam magnam enim,
+      reiciendis quaerat error cum est eveniet impedit porro asperiores dolores.
+    </p>
+    <div>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem, id itaque
+      consequuntur quasi unde dolorum in fugit qui quia ducimus porro.
+      Doloremque animi porro laboriosam tempora tempore, aliquid repudiandae
+      rerum!
+    </div>
+    <span
+      >Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore iste
+      illum dignissimos dolore et explicabo voluptas sequi, quibusdam magni
+      possimus, odit sint voluptatum fugiat animi repellendus quo a quisquam
+      mollitia.</span
+    >
+  </body>
+</html>

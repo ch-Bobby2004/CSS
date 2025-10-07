@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gradients</title>
+    <style>
+        #div1{
+            height: 500px;
+            border: 1px solid green;
+            background-image: linear-gradient(hotpink,blue);
+            background-image: linear-gradient( green,blue,hotpink);
+            background-image: linear-gradient(to right,  green,blue,hotpink);
+            background-image: linear-gradient(to bottom right,  green,blue,hotpink);
+            background-image: linear-gradient(60deg , green,blue,hotpink);
+            /* 0 means  transparent and 1 means no transparent */
+            background-image: linear-gradient(to left,  green,rgba(255,0,0,0));
+            background-image: linear-gradient(to right, white ,hotpink);
+            background-image: repeating-linear-gradient(red, yellow 10%, green 20%);
+
+            /* By default, shape is ellipse, size is farthest-corner, and position is center. */
+             background-image: radial-gradient( green,hotpink);
+             background-image: radial-gradient( green,blue,hotpink);
+            background-image: radial-gradient(circle, green,blue,hotpink);
+            background-image: radial-gradient(circle, green  20%,blue  40%,hotpink 40%) ; 
+            background-image: radial-gradient(farthest-side at 60% 55%, red, yellow, black);
+            background-image: radial-gradient(closest-side at 60% 55%, red, yellow, black);
+            background-image: radial-gradient(closest-corner at 60% 55%, red, yellow, black);
+            background-image: radial-gradient(farthest-corner at 60% 55%, red, yellow, black);
+            background-image: repeating-radial-gradient(red, yellow 10%, green 15%);
+
+
+            /* By default, angle is 0deg and position is center. */
+            background-image: conic-gradient(red, yellow, green);
+            background-image: conic-gradient(red, yellow, green, blue, black);
+            background-image: conic-gradient(red 45deg, yellow 90deg, green 210deg);
+            /* border-radius: 50%; */
+            background-image: conic-gradient(from 90deg, red, yellow, green);
+            background-image: conic-gradient(at 60% 45%, red, yellow, green);
+            background-image: repeating-conic-gradient(red 10%, yellow 20%);
+
+            
+        }
+    </style>
+</head>
+<body>
+    <div id="div1"></div>
+</body>
+</html>

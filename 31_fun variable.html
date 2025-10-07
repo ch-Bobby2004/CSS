@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>function and variables function</title>
+    <style>
+          /* function  ==== () for example rgb() this is also a function */
+        /* include variable */
+
+         /*  golobal variables */             
+        :root{
+            --primary-color: brown;
+            --btn-color :aqua;
+            --text-color: white;
+        }
+        #fun{
+            /* var(--name, value) */
+            /* value	Optional. The fallback value (used if the variable is not found) */
+            background-color: var( --primary-color);
+            height: 200px;
+            /* width: 70%; */
+           /* 200px This is fixed all devices */
+            width: calc(100% - 200px);
+            
+        }
+        a{
+            --btn-color :green;  /* local variable will override global */
+            padding: 10px 30px;
+            margin: 20px;
+            background-color: var(--btn-color);
+            color:var(--text-color);
+            text-decoration: none;
+        }
+       span{
+        --span-color :hotpink;  /* new local variable */
+        color: var(--span-color);
+
+       }
+    </style>
+</head>
+<body>
+    <div id="fun"></div>
+    <br>
+    <hr>
+    <a href="https://www.google.com">Google</a>
+    <span>Lorem ipsum dolor sit amet.</span>
+</body>
+</html>
+
+
+
+
+
+
+

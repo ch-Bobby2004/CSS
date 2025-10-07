@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>object-fit</title>
+    <style>
+        /* object-fit = used for image and vedio  */
+        img{
+            border: 2px solid red;
+            width: 700px;
+            height: 400px;
+            /* not use for background  */
+            /* object-filt and object-position same as a background-fil and background-cover  */
+            /* object-fit use on forground image not background image*/
+
+            /* defualt */
+            /* object-fit: fill;  */
+            /* object-fit: contain; */
+            /* object-fit: cover; */
+            /* object-fit: none; */
+            object-fit: scale-down;
+          
+            object-position: top center;
+            object-position: top left;
+            object-position: left;
+            object-position: bottom;
+            object-position: 15% 100%;
+
+        }
+    </style>
+</head>
+<body>
+    <img src="photo-1588064578354-c1e28d429246.jpg" alt="">
+</body>
+</html>

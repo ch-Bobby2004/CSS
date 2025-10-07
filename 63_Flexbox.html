@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox</title>
+    <style>
+        .flex-container{
+            background-color: indianred;
+            display: flex;
+            flex-flow: row wrap ;
+            justify-content:  space-between;
+            height: 400px;
+            /* stretch defualt   */
+            align-items: stretch;
+            align-items: center;
+            align-items: flex-start;
+            align-items: flex-end;
+            
+
+        }
+        .flex-child{
+            background-color: wheat;
+            margin: 20px;
+            padding: 20px;
+            /* display: inline-block; */
+            width: 100px;
+            text-align: center;
+            
+        }
+    </style>
+</head>
+<body>
+    <div class="flex-container">
+        <div class="flex-child">one</div>
+        <div class="flex-child">tow</div>
+        <div class="flex-child">three</div>
+    
+    </div>
+</body>
+</html>

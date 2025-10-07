@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animations</title>
+    <style>
+    
+        @keyframes changecolor{
+            0%{
+                background-color: blanchedalmond ; border-radius: 0%;  }
+            10%{
+                background-color: royalblue ; border-radius: 10%;  }
+            20%{
+                background-color: burlywood ; border-radius: 20%;  }
+            30%{
+                background-color: yellowgreen ; border-radius: 30%;  }
+            40%{
+                background-color: orange ; border-radius: 40%;  }
+            50%{
+                background-color: white ; border-radius: 50%;  }
+            60%{
+                background-color: black ; border-radius: 40%;  }
+            70%{
+                background-color: blue ; border-radius: 30%;  }
+            80%{
+                background-color: hotpink ; border-radius: 20%;  }
+            90%{
+                background-color: darkgreen; border-radius: 10%;  }
+            100%{
+                background-color: fuchsia; border-radius: 0%;  }
+   
+        }
+        #div1{
+            background-color: lawngreen;
+            height: 300px;
+            width: 300px;
+            animation-name:changecolor ;
+            animation-duration: 3s;
+            animation-delay: 2s;
+            animation-iteration-count: 3;
+            animation-iteration-count: infinite;
+            animation-timing-function: linear;
+        }
+    </style>
+</head>
+<body>
+    <div id="div1"></div> 
+
+</body>
+</html>

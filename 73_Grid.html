@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid</title>
+    <style>
+        .container{
+            background-color: aqua;
+            padding: 20px;
+            display: grid;
+            grid-template-columns: 200px 300px 200px ;
+            /* hegiht */
+            grid-template-rows: 100px 200px auto;
+            /*column-gap  */
+            grid-column-gap:10px ;
+            /* row-gap */
+            grid-row-gap:10px ;
+            justify-content: start;
+            justify-content: end;
+            justify-content: center;
+            justify-content: space-between;
+            justify-content: space-around;
+            justify-content: space-evenly;
+            
+           
+        }
+        .item{
+            background-color: bisque;
+            border: 1px solid black;
+            padding: 20px;
+            font-size: 40;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="item" id="grid1">This is item1</div>
+        <div class="item" id="grid2">This is item2</div>
+        <div class="item" id="grid3">This is item3</div>
+        <div class="item" id="grid4">This is item4</div>
+        <div class="item" id="grid5">This is item5</div>
+        <div class="item" id="grid6">This is item6</div>
+        <div class="item" id="grid7">This is item7</div>
+        <div class="item" id="grid8">This is item8</div>
+        <div class="item" id="grid9">This is item9</div>
+    </div>
+</body>
+</html>

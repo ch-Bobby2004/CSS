@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced selectors</title>
+    <style>
+        li{
+            /* element selector */
+            color: aquamarine;
+        }
+        #list2{
+            /* id selector */
+            color: red;
+        }
+        .list5{
+            /* class selector */
+            color: blue;
+        }
+        a:hover{
+            /* pseudo class selector */
+            color: orangered;
+        }
+        p::first-letter{
+            /* pseudo element selector */
+            font-size: 25px;
+        }
+        a[href="https://www.google.com"]{
+            /* attribute selector */
+            color: yellowgreen;
+        }
+        input[type=text]{
+            /* attribute selector */
+            padding: 23px;
+            border: 2px solid darkgreen;
+        }
+        /* *{
+            unversal selector 
+            border: 1px double black;
+        } */
+        
+        div a{
+            /*Descendant combinatory selector child at any stage */
+            color: brown;
+        }
+        div>a{
+            /*child combinatory selector direct child any stage */
+            color: fuchsia;
+        }
+        div + a{
+            /*adjacent combinatory selector just after sibling */
+            color: hotpink;
+        }
+        div ~ a{
+            /*general sibling combinatory selector all sibling */
+            color:rgb(0, 130, 59) ;
+        }
+        h1, p{
+            /*general sibling combinatory selector */
+            color:rosybrown ;
+        }
+
+
+
+    </style>
+</head>
+<body>
+    <div>
+        <h1>selector</h1>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Reiciendis, praesentium placeat! Excepturi porro similique error asperiores voluptatibus itaque nemo, voluptatum architecto! Numquam, voluptate et officia facilis maiores quo, voluptates necessitatibus quam quibusdam obcaecati facere quaerat totam alias harum vel, assumenda exercitationem nesciunt reprehenderit. Pariatur consectetur laboriosam reprehenderit similique dolorum iusto optio voluptate nulla explicabo quae, in quo repellendus et ipsam eligendi minus quia non corporis quas perspiciatis. Corporis cum aliquam debitis voluptate maxime vel consequuntur neque omnis! Molestias asperiores enim impedit, eum iste commodi ut praesentium debitis, repellat dolorum eligendi esse sint delectus voluptate? Unde praesentium explicabo quas quo culpa.</p>
+        <ul>
+            <li>list1</li>
+            <li id="list2">list2</li>
+            <li>list3</li>
+            <li>list4</li>
+            <li class="list5">list5 <a href="https://www.google.com">Google</a></li>
+            <li class="list5" >list6</li>
+            <li>list7 <a href="">Yahoo</a></li>
+            <li>list8</li>
+        </ul>
+        <a href="">direct child</a>
+    </div>
+    <a href="">ousite link</a> <br>
+    <input type="text">
+</body>
+</html>

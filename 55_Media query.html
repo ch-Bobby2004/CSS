@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- view port meta tag -->
+    <title>Media query</title>
+    <style>
+        #div1{
+            width: 70%;
+            float: left;
+            background-color: #d07fa7;
+        }
+        #div2{
+            width: 30%;
+            float: left;
+            background-color: #83def5;
+        }
+        h1{
+            font-size: 80px;
+        }
+        @media screen and (max-width: 786px){
+            #div1{
+            width: 50%;
+        }
+        #div2{
+            width: 50%;
+        }
+        }
+        
+        @media screen and (max-width: 400px){
+            #div1{
+            width: 100%;
+            color: #ffffff;
+            background: black;
+        }
+        #div2{
+            width: 100%;
+        }
+        }
+        /* responsive images and video */
+        img{
+            /* If height: auto; the element will automatically adjust its height to allow its content to be displayed correctly. */
+            width: 100%;
+            height: auto;
+        }
+        
+        
+    </style>
+</head>
+<body>
+    <img src="Vector-Pattern-PNG-Pic.png" alt="">
+    <div id="div1"><h1>Div1</h1></div>
+
+    <div id="div2"><h1>Div2</h1></div>
+</body>
+</html>

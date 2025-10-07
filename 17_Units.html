@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>units</title>
+    <style>
+        #parent{
+            border: 3px solid red;
+            /* absoulte units */
+            /* width: 10cm; */
+            /* width: 100mm; */
+            /* width: 5in; */
+            width: 800px;
+            /* width: 500pt; */
+            /* width: 500pc; */
+            font-size: 30px;
+        }
+        #child{
+            border: 2px solid blue;
+             /* relative units */
+             /*  50% of parent */
+            width: 50%;
+            /* Viewport is the browser window size. 1vw = 1% of viewport width. If the viewport is 50cm wide, 1vw is 0.5cm. */
+            /* height: 100vh; */              /* responsive*/
+            /* height: 50vh; */              /* responsive*/
+            /* width: 100vw; */
+            /* direct parent se font multiplay */
+            /* font-size: 0.5em; */
+            /* font-size: 2em; */
+            /* multiplay with html*/
+            font-size: 2rem;
+
+            
+
+            /* font-size: 10em; 10 time parent ka */
+            /* font-size: 3em; */
+            /* padding: 3em; 3 times of font-size: ; */
+            /* padding: 3em; */
+            /* 3 timse of fonts size of html tag */
+            padding: 2rem;
+        }
+        html{
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <div id="parent">
+        <p>This is parent text</p>
+        <div id="child">s parent text
+            <p>This is child text</p>
+        </div>
+    </div>
+</body>
+</html>

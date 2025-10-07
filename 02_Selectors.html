@@ -1,0 +1,88 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Css selectors</title>
+    <!-- Note: Do not add a space between the property value (20) and the unit (px):
+        Incorrect (space): margin-left: 20 px;
+        Correct (no space): margin-left: 20px; -->
+    <style>
+        /* universal selector */
+      /* * {
+        border: 5px solid red;
+      } */
+      /* The Cascade Algorithm */
+      p {
+        /* Element selector */
+        color: greenyellow;
+        background-color: plum;
+      }
+
+      #re {
+        /* id selector */
+        color: red;
+      }
+
+      .cl1 {
+        /* class selector */
+        color: blue;
+      }
+
+      .cl1 {
+        background-color: hotpink;
+      }
+      /* group selector */
+      footer,
+      span {
+        background-color: blueviolet;
+        border: 2px solid red;
+      }
+      /* descendant selector */
+      div p {
+        color: brown;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h3>Css Selectors</h3>
+    <p>
+      Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam
+      incidunt nulla autem vero non veniam temporibus, eius nemo minus sapiente
+      error nostrum inventore recusandae ea ipsa quo iure voluptatibus hic?
+    </p>
+
+    <div>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium
+        fuga, enim corporis quae minus necessitatibus beatae magni, blanditiis
+        minima laboriosam sunt ratione, esse illum. Maiores nobis voluptates
+        omnis tenetur nemo!
+      </p>
+    </div>
+
+    <p id="re">
+      Lorem, ipsum dolor sit amet consectetur adipisicing elit. Mollitia
+      assumenda consequuntur maiores qui totam corrupti modi, ex cupiditate!
+      Quia quas laborum saepe! Dolorum aperiam quidem esse animi adipisci
+      quisquam quam.
+    </p>
+    <!-- use multiple classes class="cl1 cl2 cl3"  -->
+    <p class="cl1">
+      Lorem ipsum dolor sit amet, consectetur adipisicing elit. Minima cum
+      voluptatum inventore aliquid debitis quos harum nam, accusantium
+      doloremque odit, at corporis! Odio vitae corporis ea. Corporis possimus
+      alias debitis.
+    </p>
+
+    <span
+      >Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro ratione
+      facilis animi, reprehenderit inventore, reiciendis ut pariatur blanditiis
+      ipsam sit earum dolor error nesciunt voluptate enim cupiditate rem
+      officiis possimus.
+    </span>
+
+    <footer>This is my footer</footer>
+  </body>
+</html>
